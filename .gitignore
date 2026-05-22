@@ -1,0 +1,13 @@
+node_modules/
+dist/
+uploads/
+backend/node_modules/
+backend/dist/
+**/.env
+**/.env.*
+.pnpm-store/
+.npm/
+.cache/
+*.log
+coverage/
+.DS_Store
